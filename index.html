@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlowStay | Hospedaje con diseño inteligente</title>
+    <meta
+      name="description"
+      content="Landing page práctica para reforzar HTML y CSS con Flexbox, Grid y diseño responsive mobile-first."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a href="#" class="logo">FlowStay</a>
+        <nav aria-label="Principal">
+          <ul class="nav-links">
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Diseño inspirador + experiencia simple</p>
+            <h1>Encuentra tu próxima estancia perfecta</h1>
+            <p class="hero-text">
+              Reserva espacios únicos para trabajo, descanso o aventura. Todo en una
+              interfaz clara, rápida y centrada en ti.
+            </p>
+            <div class="hero-actions">
+              <a href="#" class="btn btn-primary">Explorar destinos</a>
+              <a href="#" class="btn btn-secondary">Ver demo</a>
+            </div>
+          </div>
+          <div class="hero-card" aria-hidden="true">
+            <h2>+45k reservas mensuales</h2>
+            <p>Hosts verificados, pagos seguros y soporte 24/7.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicios" class="services section-space">
+        <div class="container">
+          <p class="section-tag">Servicios</p>
+          <h2>Todo lo necesario para viajar sin fricción</h2>
+          <div class="services-grid">
+            <article class="service-card">
+              <h3>Búsqueda inteligente</h3>
+              <p>
+                Filtros rápidos por ubicación, precio, comodidades y tipo de estancia.
+              </p>
+            </article>
+            <article class="service-card">
+              <h3>Pagos protegidos</h3>
+              <p>
+                Métodos de pago seguros con confirmación inmediata y facturación clara.
+              </p>
+            </article>
+            <article class="service-card">
+              <h3>Soporte 24/7</h3>
+              <p>
+                Atención en tiempo real para cambios, dudas o emergencias durante tu viaje.
+              </p>
+            </article>
+            <article class="service-card">
+              <h3>Experiencias locales</h3>
+              <p>
+                Descubre actividades curadas por anfitriones y guías de cada ciudad.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonios" class="testimonials section-space">
+        <div class="container">
+          <p class="section-tag">Testimonios</p>
+          <h2>Lo que dicen nuestros viajeros</h2>
+          <div class="testimonials-grid">
+            <figure class="testimonial-card">
+              <blockquote>
+                “La experiencia fue impecable: encontré un lugar hermoso en minutos y
+                el check-in fue súper fluido.”
+              </blockquote>
+              <figcaption>— Camila R., Product Designer</figcaption>
+            </figure>
+            <figure class="testimonial-card">
+              <blockquote>
+                “Viajo por trabajo cada mes y FlowStay me ahorra tiempo con sus filtros
+                y recomendaciones acertadas.”
+              </blockquote>
+              <figcaption>— Diego M., Marketing Lead</figcaption>
+            </figure>
+            <figure class="testimonial-card">
+              <blockquote>
+                “Me encantó la transparencia en precios y la atención al cliente.
+                Repetiría sin duda.”
+              </blockquote>
+              <figcaption>— Valentina P., Emprendedora</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contacto" class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 FlowStay. Práctica HTML + CSS.</p>
+        <ul class="footer-links">
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Términos</a></li>
+          <li><a href="#">Ayuda</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
